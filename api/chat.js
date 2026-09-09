@@ -16,7 +16,7 @@ import { aiKnowledge, profile } from '../src/data/content.js'
 export const config = { runtime: 'edge' }
 
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions'
-const MODEL = 'llama-3.3-70b-versatile'
+const MODEL = 'qwen/qwen3.8-27b'
 
 const MAX_MESSAGES = 12      // trim long conversations
 const MAX_CHARS = 1500       // per user message
